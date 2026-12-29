@@ -21,7 +21,7 @@ export function BeamHero({ children }: { children: ReactNode }) {
 
   return (
     <section
-      aria-labelledby="hero-title"
+      aria-labelledby="wall-title"
       className="wall-texture relative isolate flex flex-col overflow-hidden bg-wall pt-24 md:min-h-[max(100svh,760px)]"
     >
       <div className="mx-auto w-full max-w-7xl px-5 sm:px-8">{children}</div>

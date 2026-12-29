@@ -2,7 +2,7 @@ import { BeamHero } from "@/components/BeamHero";
 import { ContactButtons } from "@/components/ContactButtons";
 import { EnquiryForm } from "@/components/EnquiryForm";
 import { Header, MobileBookingBar, Wordmark } from "@/components/Header";
-import { Gallery, PhotoBand } from "@/components/Photos";
+import { Gallery, Hero } from "@/components/Photos";
 import { ServiceIcon } from "@/components/ServiceIcon";
 import { builds, faqs, process, services, site } from "@/content/site";
 
@@ -11,23 +11,13 @@ export default function Home() {
     <>
       <Header />
       <main id="top" className="pb-20 sm:pb-0">
+        <Hero />
+        <Gallery />
         <BeamHero>
-          <div className="max-w-5xl pt-6 sm:pt-10">
-            <h1 id="hero-title" className="display text-[2.6rem] sm:text-[3.6rem] lg:text-4xl">
-              <span className="lg:block">See further at night. </span>
-              <span className="lg:block">Blind no one.</span>
-            </h1>
-            <p className="measure mt-5 text-base text-fog sm:text-lg">
-              Projector retrofits, DRLs and auxiliary lights for almost any car, fitted in {site.city}.
-            </p>
-            <ContactButtons className="mt-7" />
-          </div>
+          <h2 id="wall-title" className="heading max-w-3xl text-2xl sm:text-3xl">See the difference a projector makes</h2>
         </BeamHero>
-
-        <PhotoBand />
         <Services />
         <Process />
-        <Gallery />
         <Proof />
         <Faq />
         <Book />

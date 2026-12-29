@@ -1,7 +1,11 @@
 import { site, whatsappLink } from "@/content/site";
 
-export const telLink = site.phone ? `tel:${site.phone.replace(/\s/g, "")}` : "";
-export const waLink = whatsappLink(`Hi ${site.shortName}, I'd like a quote.`);
+export const telLink = "tel:+919555185554";
+export const waMessage = `Hi ${site.name}, I'd like a quote for a headlight upgrade.
+
+Car (make, model, year):
+Interested in (projector retrofit / LED bulbs / DRLs / auxiliary lights / fog lamps):`;
+export const waLink = whatsappLink(waMessage);
 
 const base = "inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-sm font-bold text-midnight transition-opacity hover:opacity-90";
 

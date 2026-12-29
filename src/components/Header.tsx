@@ -61,3 +61,22 @@ export function MobileBookingBar() {
     </div>
   );
 }
+
+export function FloatingContact() {
+  const button =
+    "group relative inline-flex size-14 items-center justify-center rounded-full text-midnight shadow-lg shadow-black/40 ring-1 ring-black/10 transition-transform hover:scale-105 [&_svg]:size-6";
+  const label =
+    "pointer-events-none absolute left-full ml-3 whitespace-nowrap rounded-full bg-asphalt px-3 py-1.5 text-xs font-semibold text-xenon opacity-0 ring-1 ring-line transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100";
+  return (
+    <div className="fixed bottom-6 left-6 z-40 hidden flex-col gap-3 sm:flex">
+      <a href={waLink} target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp" className={`${button} bg-[#25D366]`}>
+        <ChatIcon />
+        <span aria-hidden="true" className={label}>WhatsApp us</span>
+      </a>
+      <a href={telLink} aria-label={`Call us on ${site.phone}`} className={`${button} bg-accent`}>
+        <PhoneIcon />
+        <span aria-hidden="true" className={label}>Call {site.phone}</span>
+      </a>
+    </div>
+  );
+}

@@ -1,7 +1,7 @@
 import { BeamHero } from "@/components/BeamHero";
 import { ContactButtons } from "@/components/ContactButtons";
 import { EnquiryForm } from "@/components/EnquiryForm";
-import { Header, MobileBookingBar, Wordmark } from "@/components/Header";
+import { FloatingContact, Header, MobileBookingBar, Wordmark } from "@/components/Header";
 import { Gallery, Hero } from "@/components/Photos";
 import { ServiceIcon } from "@/components/ServiceIcon";
 import { builds, faqs, process, services, site } from "@/content/site";
@@ -24,6 +24,7 @@ export default function Home() {
       </main>
       <Footer />
       <MobileBookingBar />
+      <FloatingContact />
     </>
   );
 }
@@ -151,7 +152,7 @@ function Book() {
         <div>
           <h2 id="book-title" className="display text-[2.4rem] sm:text-3xl">Get a quote for your car</h2>
           <p className="measure mt-6 text-fog">
-            Call us, or send your car&apos;s details on {site.whatsapp ? "WhatsApp" : "Instagram"} and we&apos;ll reply there.
+            Fill in the form and we&apos;ll call you back with a quote, or call or WhatsApp us directly.
           </p>
           <ContactButtons className="mt-8" />
           <dl className="mt-10 grid gap-6 sm:grid-cols-2">

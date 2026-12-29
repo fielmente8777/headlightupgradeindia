@@ -20,6 +20,10 @@ export const site = {
     followers: "22K",
   },
   whatsapp: "919555185554",
+  leads: {
+    endpoint: "https://gn.eazotel.com/api/v1/public/leads",
+    domain: "headlightupgradeindia",
+  },
   phone: "+91 95551 85554",
   address: "",
   mapsUrl: "",
